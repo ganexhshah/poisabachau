@@ -1,0 +1,3 @@
+-- SQL files placed here run automatically on first MySQL container start.
+-- Example: seed initial data, create extra databases, etc.
+-- File naming: 01_init.sql, 02_data.sql (executed alphabetically)
